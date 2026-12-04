@@ -1,0 +1,39 @@
+name = "Auditoria do modelo"
+description = "Acha erros comuns de modelagem com um clique e marca nas plantas: paredes sobrepostas ou que não se encontram, ambientes sem fechamento ou repetidos, portas e janelas sobrepostas ou fora da parede, elementos duplicados, tubos quase ligados e peças hidráulicas sem ligação."
+panel = "Auditoria"
+
+[button]
+show = "Auditar modelo"
+clear = "Limpar marcações"
+
+[show]
+title = "Auditar modelo"
+description = "Verifica paredes, ambientes, portas e janelas, elementos duplicados e as redes, e marca cada problema nas plantas: as peças em vermelho (erro) ou laranja (aviso), com um anel e uma nota numerada. Desfaz com Ctrl+Z ou Limpar marcações."
+
+[clear]
+title = "Limpar marcações da auditoria"
+description = "Apaga as notas, os anéis e a legenda e tira as cores que Auditar modelo pôs nas plantas."
+
+[check]
+title = "Auditoria do modelo (dados)"
+description = "As mesmas verificações, como dados para scripts e agentes: cada problema com a gravidade, os elementos e onde está. Não altera o modelo."
+
+[param.level]
+title = "Nível"
+description = "Só os elementos deste nível (padrão: todos)."
+
+[param.only]
+title = "Verificações"
+description = "Quais verificações fazer: walls, rooms, openings, duplicates, mep (padrão: todas)."
+
+[settings.gap]
+title = "Folga máxima"
+description = "Uma parede, tubo ou eletroduto que termina a menos disto de outro sem encostar é marcado como provável erro. Mais longe, é tratado como ponta livre de propósito."
+
+[settings.short_wall]
+title = "Parede muito curta"
+description = "Paredes mais curtas que isto são marcadas: costumam ser sobras de um clique errado."
+
+[settings.mep]
+title = "Verificar tubos e peças"
+description = "Verifica tubos e eletrodutos quase ligados e peças com conectores sem ligação às redes desenhadas no mesmo nível."

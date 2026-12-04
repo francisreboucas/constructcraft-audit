@@ -1,0 +1,39 @@
+name = "Model audit"
+description = "Finds common modeling mistakes in one click and marks them in the plans: overlapping walls or walls that stop short, unenclosed or repeated rooms, overlapping doors and windows or ones outside their wall, duplicate elements, pipes that almost connect and fixtures left unconnected."
+panel = "Audit"
+
+[button]
+show = "Audit model"
+clear = "Clear marks"
+
+[show]
+title = "Audit model"
+description = "Checks walls, rooms, doors and windows, duplicate elements and the networks, and marks each problem in the plans: its elements in red (error) or orange (warning), with a ring and a numbered note. Undo with Ctrl+Z or Clear marks."
+
+[clear]
+title = "Clear the audit's marks"
+description = "Deletes the notes, rings and legend and removes the colors Audit model put in the plans."
+
+[check]
+title = "Model audit (data)"
+description = "The same checks as data, for scripts and agents: each problem with its severity, elements and location. Does not change the model."
+
+[param.level]
+title = "Level"
+description = "Only the elements of this level (default: all)."
+
+[param.only]
+title = "Checks"
+description = "Which checks to run: walls, rooms, openings, duplicates, mep (default: all)."
+
+[settings.gap]
+title = "Largest gap"
+description = "A wall, pipe or conduit ending closer than this to another without touching it is marked as a likely mistake. Farther away, it is taken as a free end on purpose."
+
+[settings.short_wall]
+title = "Short wall"
+description = "Walls shorter than this are marked: they are usually leftovers of a stray click."
+
+[settings.mep]
+title = "Check pipes and fixtures"
+description = "Checks pipes and conduits that almost connect, and fixtures with connectors left unconnected from the networks drawn on their level."

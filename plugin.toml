@@ -1,0 +1,46 @@
+# Model audit: finds modeling mistakes and marks them in the plans (see README.md).
+id = "model_audit"
+name = "%name%"
+version = "0.1.0"
+api = 2
+description = "%description%"
+authors = ["Francis Rebouças"]
+license = "GPL-3.0-or-later"
+main = "main.lua"
+
+[[buttons]]
+command = "show"
+label = "%button.show%"
+icon = "icons/model_audit.svg"
+panel = "%panel%"
+
+[[buttons]]
+command = "clear"
+label = "%button.clear%"
+icon = "icons/clear.svg"
+panel = "%panel%"
+size = "small"
+
+[settings.gap]
+type = "number"
+ui = "length"
+default = 0.30
+minimum = 0.02
+maximum = 1.0
+title = "%settings.gap.title%"
+description = "%settings.gap.description%"
+
+[settings.short_wall]
+type = "number"
+ui = "length"
+default = 0.10
+minimum = 0.0
+maximum = 1.0
+title = "%settings.short_wall.title%"
+description = "%settings.short_wall.description%"
+
+[settings.mep]
+type = "boolean"
+default = true
+title = "%settings.mep.title%"
+description = "%settings.mep.description%"
